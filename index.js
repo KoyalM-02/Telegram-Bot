@@ -29,7 +29,7 @@ try {
 
     bot.help((ctx) => ctx.reply('🆘here')) //  /help
 
-    bot.hears('hii', (ctx) => ctx.reply('Hey honeyy wt\'s up'))
+    bot.hears('hii', (ctx) => ctx.reply('Hey wt\'s up'))
 
     // bot.command('quit', async (ctx) => {
     //     //Explicit usage
@@ -41,10 +41,10 @@ try {
 
     bot.on('text',(ctx) => {
         console.log(ctx.update.message);
-        if(ctx.update.message.text == 'I Love You'){
-            ctx.reply('I Love You Too');
+        if(ctx.update.message.text == 'Hru'){
+            ctx.reply('Good');
         }else if(ctx.update.message.text == 'onjoo'){
-            ctx.reply('honeyy❤️');
+            ctx.reply('yess');
         }else{
              ctx.reply('I don\'t understand humans');
         }
